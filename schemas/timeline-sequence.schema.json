@@ -1,0 +1,25 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://example.invalid/video-editing/timeline-sequence.schema.json",
+ "title":"Timeline Sequence","type":"object",
+ "required":["sequence_id","project_id","revision","frame_rate","width","height","tracks","clips"],
+ "properties":{
+  "sequence_id":{"type":"string","minLength":1},"project_id":{"type":"string","minLength":1},
+  "revision":{"type":"integer","minimum":0},
+  "frame_rate":{"type":"object","required":["numerator","denominator"],"properties":{"numerator":{"type":"integer","minimum":1},"denominator":{"type":"integer","minimum":1}},"additionalProperties":false},
+  "width":{"type":"integer","minimum":1},"height":{"type":"integer","minimum":1},
+  "pixel_aspect_ratio":{"type":"string"},"colour_space":{"type":["string","null"]},
+  "audio_sample_rate":{"type":["integer","null"],"minimum":1},
+  "tracks":{"type":"array","items":{"type":"object","required":["track_id","kind","order"],"properties":{"track_id":{"type":"string"},"name":{"type":"string"},"kind":{"enum":["video","audio","graphics","subtitle","effect"]},"order":{"type":"integer"},"muted":{"type":"boolean"},"locked":{"type":"boolean"},"visible":{"type":"boolean"}},"additionalProperties":false}},
+  "clips":{"type":"array","items":{"type":"object","required":["clip_id","asset_id","track_id","source_in","source_out","timeline_start","duration_frames"],"properties":{
+   "clip_id":{"type":"string"},"asset_id":{"type":"string"},"track_id":{"type":"string"},
+   "source_in":{"type":"integer","minimum":0},"source_out":{"type":"integer","minimum":1},
+   "timeline_start":{"type":"integer","minimum":0},"duration_frames":{"type":"integer","minimum":1},
+   "speed":{"type":"number","exclusiveMinimum":0},"enabled":{"type":"boolean"},
+   "transform":{"type":"object"},"effect_ids":{"type":"array","items":{"type":"string"}},
+   "transition_in_id":{"type":["string","null"]},"transition_out_id":{"type":["string","null"]}
+  },"additionalProperties":false}},
+  "transitions":{"type":"array","items":{"type":"object","required":["transition_id","type","duration_frames"],"properties":{"transition_id":{"type":"string"},"type":{"type":"string"},"duration_frames":{"type":"integer","minimum":1},"rationale":{"type":"string"}},"additionalProperties":false}},
+  "metadata":{"type":"object"}
+ },"additionalProperties":false
+}

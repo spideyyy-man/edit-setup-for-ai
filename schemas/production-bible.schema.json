@@ -1,0 +1,23 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://example.invalid/video-editing/production-bible.schema.json",
+ "title":"Production Bible","type":"object",
+ "required":["project_id","version","subject_identity","visual_language","continuity_rules"],
+ "properties":{
+  "project_id":{"type":"string"},"version":{"type":"integer","minimum":1},
+  "subject_identity":{"type":"array","items":{"type":"string"}},
+  "brand_rules":{"type":"array","items":{"type":"string"}},
+  "visual_language":{"type":"object","properties":{
+   "palette":{"type":"array","items":{"type":"string"}},"lighting":{"type":["string","null"]},
+   "camera_grammar":{"type":["string","null"]},"lens_language":{"type":["string","null"]},
+   "composition":{"type":["string","null"]},"texture":{"type":["string","null"]},
+   "motion_grammar":{"type":["string","null"]},"colour_pipeline":{"type":["string","null"]}
+  },"additionalProperties":false},
+  "audio_identity":{"type":["string","null"]},
+  "continuity_rules":{"type":"array","items":{"type":"string"}},
+  "controlled_variations":{"type":"array","items":{"type":"string"}},
+  "forbidden_changes":{"type":"array","items":{"type":"string"}},
+  "approved_references":{"type":"array","items":{"type":"string"}},
+  "change_log":{"type":"array","items":{"type":"string"}}
+ },"additionalProperties":false
+}

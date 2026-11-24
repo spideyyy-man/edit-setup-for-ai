@@ -1,0 +1,7 @@
+{
+ "sequence_id":"SEQ-001","project_id":"PROJECT-001","revision":0,
+ "frame_rate":{"numerator":25,"denominator":1},"width":1920,"height":1080,"pixel_aspect_ratio":"1:1","colour_space":"Rec.709","audio_sample_rate":48000,
+ "tracks":[{"track_id":"V1","name":"Main picture","kind":"video","order":1,"muted":false,"locked":false,"visible":true}],
+ "clips":[{"clip_id":"CLIP-001","asset_id":"ASSET-0001","track_id":"V1","source_in":0,"source_out":150,"timeline_start":0,"duration_frames":150,"speed":1,"enabled":true,"transform":{},"effect_ids":[],"transition_in_id":null,"transition_out_id":null}],
+ "transitions":[],"metadata":{}
+}

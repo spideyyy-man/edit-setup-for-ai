@@ -1,30 +1,28 @@
-# Sound Design & Audio Post
+# Sound Design and Mix Standards
 
-## Sound layers
-1. Dialogue / narration: intelligibility, performance, edit continuity.
-2. Foley: tactile actions synchronised to visible movement.
-3. Spot SFX: impacts, clicks, whooshes, risers, UI sounds and transitions.
-4. Ambience: room tone, environment, weather, crowd and spatial texture.
-5. Music: emotional arc, rhythm, energy, transitions and ending.
-6. Design layers: drones, textures, designed impacts, tonal sweeps and sonic logos.
+## Sound is narrative
+Every sound must serve information, physical realism, rhythm or emotion. A moving object does not automatically need a whoosh. Silence can be an intentional beat.
 
-## Workflow
-- Build a timecoded audio cue sheet from the storyboard.
-- Identify every sound by narrative purpose, start/end, perspective, intensity and source/license.
-- Clean dialogue: remove noise carefully, de-click/de-ess, EQ, compress and automate.
-- Edit breaths and pauses naturally; do not destroy performance.
-- Place Foley and spot SFX to picture with accurate transient alignment.
-- Use ambience to create a continuous acoustic space.
-- Edit music to the story; avoid arbitrary looping and abrupt endings.
-- Duck music under dialogue; automate rather than simply lowering the entire track.
-- Mix, meter, loudness-normalise and audition on headphones, speakers and phone.
+## Layer architecture
+1. Dialogue and voiceover.
+2. Production sound and room tone.
+3. Location ambience and environmental beds.
+4. Foley and tactile detail.
+5. Designed SFX and transitions.
+6. Music and score.
+7. Master bus processing and loudness.
 
-## SFX rules
-- Use sound to reinforce important actions, transitions and emotional beats—not every movement.
-- Layer transient + body + tail when an impact needs weight.
-- Match material, scale, distance and environment.
-- Use pre-lap and tail overlap for smooth transitions.
-- Avoid clipping, harsh peaks, repetitive stock sounds and competing frequencies.
+## Dialogue
+Edit breaths with care, remove distracting noise without artifacts, use clip gain before compression, maintain natural dynamics and intelligibility. Do not use denoise so aggressively that speech sounds watery or metallic.
 
-## Deliverable
-Provide a cue sheet with timecode, layer, sound description, source, edit/treatment, gain/automation, sync point, license and status. Measure integrated loudness, true peak and loudness range; targets must be chosen for the delivery platform and brief, not copied blindly.
+## Foley and SFX
+Synchronise transients to visible contact/action. Match distance, material, room and perspective. Vary repeated sounds. Keep transient density controlled; avoid stacking impacts, risers and whooshes on every cut.
+
+## Music
+Music supports the arc; it should not dictate every cut. Build around dialogue and key story beats. Use licensed/approved tracks and retain cue metadata. Check endings and transitions.
+
+## Mix and QC
+Check dialogue consistency, music masking, phase, mono compatibility, clipping, integrated loudness, loudness range, true peak, fades, room tone and channel mapping. Measure the final encoded file when possible. Store stems and meter evidence.
+
+## Provenance
+Record source, creator/provider, license, attribution, commercial rights and territory for music and SFX independently.

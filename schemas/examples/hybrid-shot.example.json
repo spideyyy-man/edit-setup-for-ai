@@ -1,0 +1,9 @@
+{
+ "project_id":"PROJECT-001","scene_id":"SCENE-01","shot_id":"SHOT-001","purpose":"Introduce hero product",
+ "primary_method":"live-action","layers":[
+  {"layer_id":"L1","role":"background plate","asset_type":"live-action","asset_id":"ASSET-0001","blend_or_composite_mode":null,"start_frame":0,"end_frame":150,"notes":"Approved plate required"},
+  {"layer_id":"L2","role":"title overlay","asset_type":"procedural-2d","asset_id":null,"blend_or_composite_mode":"normal","start_frame":15,"end_frame":140,"notes":"Exact brand typography"}
+ ],
+ "duration_frames":150,"frame_rate":25,"continuity_constraints":["Product label must match approved artwork"],
+ "fallback":"Use approved still with controlled camera move","acceptance_criteria":["Product identity accurate","Title legible","No edge artefacts"],"approval_required":true,"status":"planned"
+}

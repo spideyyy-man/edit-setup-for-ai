@@ -1,74 +1,105 @@
-# Video Editing Master Repository
+# Video Editing — Production Knowledge System
 
-A production-grade knowledge and capability repository for creating, animating, editing, finishing and delivering video.
+A shared, implementation-oriented production knowledge base for planning, generating, animating, editing, finishing and delivering video. It supports two separate applications—EDIT and EDIT2—without duplicating either application's runtime.
 
-This repository is the shared foundation for EDIT (normal editing agent) and EDIT2 (AI editing agent). It is not a replacement for either application. It consolidates standards, workflows, prompt systems, tool intelligence, reusable skills and source traceability.
+## What this repository is
+- A production playbook library covering idea-to-video, prompt-to-video, code animation, hybrid production and existing-footage editing.
+- A collection of reusable prompts, project templates, schemas and agent skills.
+- A capability/provenance reference for tools and providers.
+- A shared knowledge and artifact-contract layer for EDIT and EDIT2.
 
-## Scope
-- Idea-to-video: research, concepts, scripts, storyboards, shot lists and production plans.
-- Generative media: image/video/audio generation, prompt engineering, consistency and provider routing.
-- Animation: 2D/3D animation, motion graphics, compositing, transitions and visual effects.
-- Editing: ingest, sync, selects, rough cut, fine cut, pacing, captions, colour, finishing and export.
-- Sound: dialogue, voiceover, Foley, SFX, ambience, music, mixing and loudness.
-- Engineering: FFmpeg, rendering, automation, validation, reproducibility and agent integration.
+It is **not** a video editor, media database, render engine, provider entitlement, or claim that every listed tool is installed.
+
+## Start here
+1. [Master production pipeline](01-production-workflows/MASTER-PIPELINE.md)
+2. [Video creation approaches](02-video-creation/VIDEO-CREATION-APPROACHES.md)
+3. [Prompt-to-video playbook](02-video-creation/PROMPT-TO-VIDEO-PLAYBOOK.md)
+4. [Animation pipeline](03-animation-motion/ANIMATION-PIPELINE.md)
+5. [Hybrid production](01-production-workflows/HYBRID-PRODUCTION-PLAYBOOK.md)
+6. [Editing and post-production](04-editing-postproduction/EDITING-PIPELINE.md)
+7. [Sound design](05-audio-sound-design/SOUND-DESIGN.md)
+8. [QC and delivery profiles](09-quality-control/QC-STANDARDS.md)
+9. [Claude orchestration](08-agent-integration/CLAUDE-VIDEO-PRODUCTION-METHOD.md)
+10. [EDIT / EDIT2 integration contract](08-agent-integration/EDIT-EDIT2-INTEGRATION.md)
 
 ## Repository map
 | Area | Purpose |
 |---|---|
-| 00-governance | Operating rules, contribution, roadmap |
-| 01-production-workflows | End-to-end production playbooks |
-| 02-video-creation | Concepts, scripts, storyboards, shot design, AI footage |
-| 03-animation-motion | 2D/3D animation, motion systems, compositing |
-| 04-editing-postproduction | Editorial craft, timeline operations and finishing |
-| 05-audio-sound-design | SFX, Foley, voice, music and mix standards |
-| 06-ai-generation-prompts | Reusable prompt patterns and model-specific templates |
-| 07-tools-and-providers | Capability-first tool and provider catalog |
-| 08-agent-integration | EDIT / EDIT2 contracts and automation |
-| 09-quality-control | Objective and creative quality gates |
-| 10-reference-library | Curated references and examples |
-| 11-source-registry | Upstream repositories, skills, licenses, import status |
-| 12-examples | Reproducible production case studies |
-| 13-research | Experiments and evaluations |
+| 00-governance | Operating principles, roadmap, contribution |
+| 01-production-workflows | Master and hybrid production procedures |
+| 02-video-creation | Creative development, prompts, continuity, generation |
+| 03-animation-motion | Animation runtimes, craft and workflows |
+| 04-editing-postproduction | Editing, timeline, colour, captions and finishing |
+| 05-audio-sound-design | Dialogue, ambience, Foley, SFX, music and mix |
+| 06-ai-generation-prompts | Prompt engineering and shot templates |
+| 07-tools-and-providers | Tool catalog and dated capability baseline |
+| 08-agent-integration | Claude method, app contracts and adoption handoffs |
+| 09-quality-control | QC standards and delivery profiles |
+| 10-reference-library | Curated external references |
+| 11-source-registry | Source, license and import policy |
+| 12-examples | Local production inventory and case studies |
+| 13-research | Research notes |
+| schemas | Versionable machine-readable contracts and fixtures |
+| skills | Trigger-based Claude/agent routing skills |
+| templates | Project starters and prompt packs |
+| scripts | Repository structure and link validation |
 
-## Start here
-1. [Video creation approaches](02-video-creation/VIDEO-CREATION-APPROACHES.md) — choose the right production method.
-2. [Prompt-to-video playbook](02-video-creation/PROMPT-TO-VIDEO-PLAYBOOK.md) — idea-to-generated-video workflow.
-3. [Generation strategy](02-video-creation/GENERATION-STRATEGY.md) — modes, economics and fallback ladder.
-4. [Animation pipeline](03-animation-motion/ANIMATION-PIPELINE.md) — code-driven animation from brief to delivery.
-5. [Runtime selector](03-animation-motion/RUNTIME-SELECTOR.md) — choose the right animation framework.
-6. [Motion design grammar](03-animation-motion/MOTION-DESIGN-GRAMMAR.md) — timing, easing, hierarchy and transitions.
-7. [Hybrid production playbook](01-production-workflows/HYBRID-PRODUCTION-PLAYBOOK.md) — coordinate generated/live footage, motion, 3D, compositing and sound.
-8. [Media strategy](01-production-workflows/MEDIA-STRATEGY-AND-ASSET-ORCHESTRATION.md) — asset lifecycle, metadata, rights and lineage.
-9. [Scene mixing](01-production-workflows/SCENE-MIXING-AND-COMPOSITING.md) — compositing and integration standards.
-10. [Audio integration](05-audio-sound-design/AUDIO-INTEGRATION-WORKFLOW.md) — dialogue, ambience, Foley, SFX and music.
-11. [Claude video production method](08-agent-integration/CLAUDE-VIDEO-PRODUCTION-METHOD.md) — agent roles, stages, artifact contracts and approval gates.
-12. [Editing pipeline](04-editing-postproduction/EDITING-PIPELINE.md) — editing and post-production.
-13. [Sound design](05-audio-sound-design/SOUND-DESIGN.md) — audio craft and mix.
-14. [QC standards](09-quality-control/QC-STANDARDS.md) — delivery gates.
+## Contracts and validation
+- [Schema catalog](schemas/README.md) — machine-readable artifact contracts and fixture index.
+- [Repository validator](scripts/validate-repository.mjs) — checks JSON syntax, schema headers/IDs, local links and required structure.
 
 ## Skills
-- [video-and-motion](skills/video-and-motion/SKILL.md) — end-to-end video production and routing.
-- [animation-motion](skills/animation-motion/SKILL.md) — code-driven 2D/3D animation and motion graphics.
-- [hybrid-production](skills/hybrid-production/SKILL.md) — multi-medium production orchestration.
+Load only the relevant skill:
+- [video-and-motion](skills/video-and-motion/SKILL.md)
+- [animation-motion](skills/animation-motion/SKILL.md)
+- [hybrid-production](skills/hybrid-production/SKILL.md)
+- [editing-postproduction](skills/editing-postproduction/SKILL.md)
+- [sound-design](skills/sound-design/SKILL.md)
 
-## Non-negotiable rules
-1. Preserve source attribution, license, version and upstream URL for every imported asset.
-2. Never copy a repository wholesale before checking its license and provenance.
-3. Keep source snapshots separate from original work and local adaptations.
-4. Never describe a capability as installed, connected or verified without evidence.
-5. Never claim AI generation when the output came from deterministic rules or local procedural rendering.
-6. Never overwrite original media; all editing is non-destructive.
-7. Every production must have a brief, plan, asset manifest, approval points and QC report.
-8. Prefer reusable workflows over one-off prompt dumps.
+Index: [SKILL-INDEX.md](skills/SKILL-INDEX.md)
 
-## Current status
-Prompt-to-video, code-animation and hybrid-production knowledge/contracts are documented. Runtime availability, provider access and production validation remain separate open tasks. Inventory entries are not proof of current entitlement or successful operation.
+## Key engineering rules
+1. Preserve original media; edit non-destructively.
+2. Use stable IDs and traceable asset lineage.
+3. Use integer timeline frames with an explicit timebase.
+4. Separate AI suggestions from deterministic analysis and approved edits.
+5. Use the simplest production medium that meets the shot's requirement.
+6. Never use generative video for exact text, UI, equations or identity-critical product labels.
+7. Record rights, source, model/provider, version and cost where applicable.
+8. Do not claim runtime/provider capability without current evidence.
+9. Validate the encoded output, not only the preview or render command.
+10. Keep EDIT/EDIT2's own timeline, storage, render and job systems authoritative.
 
-## First source projects
-- OpenMontage: `D:\spideyy\OpenMontage` — upstream project; AGPL-3.0 license. Use for architectural study; no wholesale code/skill import.
-- EDIT2: `D:\spideyy\Automation and Agents\EDIT2` — user's editing application and AI production engine.
-- Video and Motion: `D:\spideyy\Video and Motion` — local production workspace, HyperFrames projects and VoiceStudio assets.
-- Video and Motion skill: `D:\spideyy\Video and Motion\.claude\skills\video-and-motion\SKILL.md`.
-- EDIT: `D:\spideyy\Automation and Agents\EDIT` — separate agent/control workspace.
+## EDIT / EDIT2 adoption
+The integration contract and app-specific handoff instructions are in [08-agent-integration/adoption](08-agent-integration/adoption/MASTER-REPOSITORY-ADOPTION-PLAN.md). Application-side changes must follow each app's AGENTS.md and owner workflow. The master repository does not silently patch application code.
 
-See 11-source-registry/SOURCES.md before importing anything.
+## Validate this repository
+Run with Node.js 22 or newer:
+
+```powershell
+node scripts/validate-repository.mjs
+```
+
+This checks JSON syntax, schema headers/IDs, local Markdown links and required repository structure. It does not prove application runtime behavior, media quality, rights, provider access or schema compatibility with EDIT/EDIT2.
+
+## Examples and templates
+- [Botanica launch case study](12-examples/case-studies/BOTANICA-LAUNCH.md) — real local production report, attribution and QC evidence.
+- [Project templates](templates) — prompt-to-video, code animation, hybrid and editing starters.
+- [Prompt packs](templates/prompt-packs) — product film, explainer, documentary, social ad, podcast and cinematic short.
+- [Render profiles](templates/render-profiles) — web, vertical social and master archive.
+- [Audio cue library](templates/audio-cue-library) — SFX patterns and mix session template.
+
+## Current capability snapshot
+See [RUNTIME-CAPABILITY-BASELINE.md](07-tools-and-providers/RUNTIME-CAPABILITY-BASELINE.md). It is time-bound; verify external provider credentials, entitlements, pricing, region and terms before production.
+
+## Release record
+- [Release status](RELEASE-STATUS.md)
+- [Validation report](VALIDATION-REPORT.md)
+- [Changelog](CHANGELOG.md)
+- [Template library](templates/README.md)
+
+## Source and licensing policy
+See [SOURCES.md](11-source-registry/SOURCES.md) and [IMPORT-POLICY.md](11-source-registry/IMPORT-POLICY.md). OpenMontage is identified as AGPL-3.0 in the local source audit; this repository contains independently authored workflows and architecture, not a wholesale copy of that project.
+
+## Release status
+Knowledge workflows, schemas, templates and skill routing are maintained here. Application adoption and external provider verification remain separate, evidence-gated tasks. No remote GitHub destination is configured; do not push until the owner confirms the target account/repository.

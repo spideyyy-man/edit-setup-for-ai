@@ -28,8 +28,14 @@ Documented capabilities include an approval-driven persistent state machine, sto
 - Local animated scene rendering has hardware/memory constraints; bounded fallback paths are important.
 - Deployment and real external storage/provider verification have separate gates.
 
-## Historical verification evidence
-Project documentation records extensive unit, real-media integration, security, upload, crash-recovery and browser E2E coverage. A prior project checkpoint reported 101/101 tests and four real MP4 scenarios. Treat this as historical evidence, not a substitute for rerunning the current branch's suite.
+## Verification evidence
+- **2026-11-24 local run:** `npm run typecheck` passed.
+- **2026-11-24 local run:** `npm test` exited 0 — 33 test files passed, 2 skipped; 144 tests passed, 2 skipped. Included real-media pipelines, four production scenarios, crash recovery, S3-compatible adapter tests, timeline/edit operations, audio, captions, local Piper/Whisper and offline scene rendering.
+- **2026-11-24 local run:** `npm run e2e` exited 0 — web build passed and Playwright journey passed (1 test, 1.6 minutes).
+- The large-upload test and Claude integration test were skipped by the normal suite. No `test:large` run was performed because this knowledge-repository change did not touch upload/storage code.
+- S3 coverage is against an in-memory S3-compatible test server, not a real commercial bucket. External transcription/vision providers and account entitlements remain separately gated.
+
+These results apply to the inspected local EDIT2 working copy on 2026-11-24; they do not certify deployment, external providers or the separate EDIT repository.
 
 ## Integration priorities
 - Reuse EDIT2's actual editing/render engine rather than duplicating it here.

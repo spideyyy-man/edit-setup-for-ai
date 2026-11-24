@@ -7,13 +7,16 @@ Create a reliable, high-quality video production knowledge system that can guide
 Choose the production method from the brief, constraints, quality target, rights, budget, time and available hardware. Select a tool only after the capability is defined. Maintain alternatives, but do not install overlapping tools without a measured reason.
 
 ## Evidence labels
-Use these labels in docs and catalogs:
-- VERIFIED: tested in the intended environment with evidence and date.
-- IMPLEMENTED: code or workflow exists, but not necessarily production-verified.
-- AVAILABLE: provider/tool is known, entitlement or runtime not checked.
-- BLOCKED: dependency, credential, hardware or access missing.
-- EXPERIMENTAL: quality or reliability not yet established.
-- DEPRECATED: do not use for new work; migration path required.
+Use these labels consistently in docs and capability records:
+- **VERIFIED:** tested in the intended environment with reproducible evidence and date.
+- **IMPLEMENTED:** documentation, schema or code exists; production behaviour may remain unverified.
+- **AVAILABLE-UNVERIFIED:** tool/provider is known or detected, but entitlement, authentication, runtime or quality is not confirmed.
+- **CONFIGURED-BLOCKED:** a required credential, dependency, hardware resource or access path is missing.
+- **EXPERIMENTAL:** quality/reliability is not yet established.
+- **DEPRECATED:** do not use for new work; migration path required.
+- **UNKNOWN:** no reliable evidence. Do not convert absence from PATH into proof of non-installation.
+
+The capability-record schema uses machine-readable status values; map these human labels explicitly rather than inventing new statuses.
 
 ## Source integrity
 Every imported skill, workflow, prompt, code sample, model adapter or reference must record its origin, license, version/commit, retrieval date and modifications. Respect upstream licenses and notices. If license is unknown, link and summarize; do not copy.

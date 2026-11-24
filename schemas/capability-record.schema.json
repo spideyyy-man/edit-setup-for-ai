@@ -1,0 +1,20 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://example.invalid/video-editing/capability-record.schema.json",
+ "title":"Runtime Capability Record","type":"object",
+ "required":["capability_id","tool_name","capability","execution_mode","status","last_verified"],
+ "properties":{
+  "capability_id":{"type":"string"},"tool_name":{"type":"string"},"provider":{"type":["string","null"]},
+  "capability":{"type":"string"},"execution_mode":{"enum":["local","cloud","hybrid","manual"]},
+  "status":{"enum":["verified","available-unverified","configured-blocked","not-installed","not-entitled","deprecated","unknown"]},
+  "version":{"type":["string","null"]},"supported_inputs":{"type":"array","items":{"type":"string"}},
+  "supported_outputs":{"type":"array","items":{"type":"string"}},
+  "cost_model":{"type":["string","null"]},"limits":{"type":"array","items":{"type":"string"}},
+  "license_or_terms":{"type":["string","null"]},"data_handling":{"type":["string","null"]},
+  "hardware_requirements":{"type":["string","null"]},"failure_modes":{"type":"array","items":{"type":"string"}},
+  "fallbacks":{"type":"array","items":{"type":"string"}},
+  "evidence":{"type":"array","items":{"type":"string"}},
+  "last_verified":{"type":"string","format":"date-time"},"verified_by":{"type":["string","null"]},
+  "expires_after_days":{"type":["integer","null"],"minimum":1}
+ },"additionalProperties":false
+}

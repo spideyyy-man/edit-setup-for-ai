@@ -1,0 +1,21 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://example.invalid/video-editing/edit-decision-list.schema.json",
+ "title":"Edit Decision List","type":"object",
+ "required":["project_id","sequence_id","base_revision","decisions"],
+ "properties":{
+  "project_id":{"type":"string"},"sequence_id":{"type":"string"},"base_revision":{"type":"integer","minimum":0},
+  "decisions":{"type":"array","items":{"type":"object","required":["decision_id","operation","rationale","approval_state"],"properties":{
+   "decision_id":{"type":"string"},"operation":{"enum":["insert","trim","split","move","delete","ripple-delete","replace","transition","speed","transform","audio-gain","caption-edit"]},
+   "asset_id":{"type":["string","null"]},"clip_id":{"type":["string","null"]},
+   "source_in":{"type":["integer","null"],"minimum":0},"source_out":{"type":["integer","null"],"minimum":1},
+   "timeline_start":{"type":["integer","null"],"minimum":0},"duration_frames":{"type":["integer","null"],"minimum":1},
+   "track_id":{"type":["string","null"]},"rationale":{"type":"string","minLength":1},
+   "recommended_by":{"type":["string","null"]},"method":{"type":["string","null"]},
+   "confidence":{"type":["number","null"],"minimum":0,"maximum":1},
+   "approval_state":{"enum":["suggested","approved","rejected","applied","conflict","undone"]},
+   "created_at":{"type":["string","null"],"format":"date-time"}
+  },"additionalProperties":false}},
+  "status":{"enum":["draft","review","approved","applied","conflicted","archived"]}
+ },"additionalProperties":false
+}

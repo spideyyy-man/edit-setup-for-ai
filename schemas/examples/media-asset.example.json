@@ -1,0 +1,8 @@
+{
+ "asset_id":"ASSET-0001","project_id":"PROJECT-001","scene_id":"SCENE-01","shot_id":"SHOT-001",
+ "asset_type":"live-action","role":"hero-plate","uri":"media/originals/hero.mov","version":1,
+ "origin":{"kind":"captured","creator":"camera-unit","provider":null,"model_or_tool":"camera","source_url":null,"created_at":null},
+ "rights":{"status":"pending-review","license":null,"attribution":null,"commercial_use":null,"territory":null,"notes":"Rights review required"},
+ "technical":{"container":"mov","codec":null,"duration_seconds":12.5,"width":3840,"height":2160,"frame_rate":25,"sample_rate_hz":48000,"channels":2,"colour_primaries":null,"transfer_characteristic":null,"matrix_coefficients":null,"alpha_mode":"none"},
+ "derived_from":[],"supersedes":null,"checksum":null,"review_status":"ingested","review_notes":[]
+}

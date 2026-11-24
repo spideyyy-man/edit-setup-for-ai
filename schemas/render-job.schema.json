@@ -1,0 +1,18 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://example.invalid/video-editing/render-job.schema.json",
+ "title":"Render Job","type":"object",
+ "required":["render_id","project_id","sequence_id","sequence_revision","profile_id","output_uri","status"],
+ "properties":{
+  "render_id":{"type":"string"},"project_id":{"type":"string"},"sequence_id":{"type":"string"},
+  "sequence_revision":{"type":"integer","minimum":0},"profile_id":{"type":"string"},
+  "output_uri":{"type":"string"},"temporary_uri":{"type":["string","null"]},
+  "renderer":{"type":["string","null"]},"renderer_version":{"type":["string","null"]},
+  "settings":{"type":"object"},"expected_duration_frames":{"type":["integer","null"],"minimum":1},
+  "estimated_cost":{"type":["number","null"],"minimum":0},"actual_cost":{"type":["number","null"],"minimum":0},
+  "started_at":{"type":["string","null"],"format":"date-time"},"completed_at":{"type":["string","null"],"format":"date-time"},
+  "status":{"enum":["queued","preflight","rendering","validating","publishing","succeeded","failed","cancelled","blocked"]},
+  "failure_code":{"type":["string","null"]},"failure_message":{"type":["string","null"]},
+  "output_checksum":{"type":["string","null"]},"validation_report_id":{"type":["string","null"]}
+ },"additionalProperties":false
+}

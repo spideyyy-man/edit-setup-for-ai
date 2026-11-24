@@ -1,0 +1,19 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "$id":"https://example.invalid/video-editing/qc-report.schema.json",
+ "title":"Quality Control Report","type":"object",
+ "required":["report_id","project_id","render_id","overall_status","checks"],
+ "properties":{
+  "report_id":{"type":"string"},"project_id":{"type":"string"},"render_id":{"type":"string"},
+  "overall_status":{"enum":["pass","pass-with-notes","fail","incomplete"]},
+  "checks":{"type":"array","items":{"type":"object","required":["check_id","category","status","severity"],"properties":{
+   "check_id":{"type":"string"},"category":{"enum":["decode","metadata","duration","video","audio","captions","accessibility","rights","factual","visual-review","human-watchthrough"]},
+   "status":{"enum":["pass","fail","not-applicable","not-measured","pending"]},
+   "severity":{"enum":["blocker","major","minor","note"]},
+   "measurement":{"type":["string","number","null"]},"expected":{"type":["string","number","null"]},
+   "evidence_uri":{"type":["string","null"]},"notes":{"type":"string"}
+  },"additionalProperties":false}},
+  "reviewer":{"type":["string","null"]},"reviewed_at":{"type":["string","null"],"format":"date-time"},
+  "output_checksum":{"type":["string","null"]},"approval_id":{"type":["string","null"]}
+ },"additionalProperties":false
+}

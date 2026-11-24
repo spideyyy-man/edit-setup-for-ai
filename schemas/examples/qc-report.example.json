@@ -1,0 +1,1 @@
+{"report_id":"QC-001","project_id":"PROJECT-001","render_id":"RENDER-001","overall_status":"incomplete","checks":[{"check_id":"decode","category":"decode","status":"pending","severity":"blocker","measurement":null,"expected":"full decode","evidence_uri":null,"notes":"Awaiting render"}],"reviewer":null,"reviewed_at":null,"output_checksum":null,"approval_id":null}
