@@ -16,7 +16,8 @@
 - [x] Shot prompt contract and reusable template.
 - [x] Multi-shot continuity bible and schema.
 - [x] Generation-mode strategy, economics and fallback ladder.
-- [ ] Expand script, storyboard and full production-bible contracts.
+- [x] Machine-readable contracts for production brief, script, storyboard, shot and provider capability.
+- [ ] Expand full production-bible and asset-manifest contracts.
 - [ ] 2D/3D animation, motion graphics and compositing.
 - [ ] Editing craft, timeline operations and post-production.
 - [ ] SFX, Foley, ambience, dialogue, music and mix standards.

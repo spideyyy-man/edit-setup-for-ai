@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/video-editing/script.schema.json",
+  "title": "Timed Video Script",
+  "type": "object",
+  "required": ["project_id", "version", "format", "beats"],
+  "properties": {
+    "project_id": {"type": "string"},
+    "version": {"type": "integer", "minimum": 1},
+    "format": {"enum": ["voiceover", "dialogue", "visual-only", "mixed"]},
+    "language": {"type": ["string", "null"]},
+    "estimated_duration_seconds": {"type": ["number", "null"], "minimum": 0},
+    "beats": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["beat_id", "purpose", "start_seconds", "end_seconds"], "properties": {"beat_id": {"type": "string"}, "purpose": {"enum": ["hook", "establish", "explain", "demonstrate", "contrast", "reveal", "reinforce", "close", "pause"]}, "start_seconds": {"type": "number", "minimum": 0}, "end_seconds": {"type": "number", "exclusiveMinimum": 0}, "spoken_text": {"type": ["string", "null"]}, "on_screen_text": {"type": "array", "items": {"type": "string"}}, "visual_intent": {"type": "string"}, "sound_intent": {"type": ["string", "null"]}, "notes": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": false}},
+    "approval_status": {"enum": ["draft", "review", "approved", "rejected"]}
+  },
+  "additionalProperties": false
+}

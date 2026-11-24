@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/video-editing/production-brief.schema.json",
+  "title": "Video Production Brief",
+  "type": "object",
+  "required": ["project_id", "objective", "audience", "deliverables", "constraints", "status"],
+  "properties": {
+    "project_id": {"type": "string", "minLength": 1},
+    "title": {"type": "string"},
+    "objective": {"type": "string", "minLength": 1},
+    "audience": {"type": "string"},
+    "single_takeaway": {"type": ["string", "null"]},
+    "platforms": {"type": "array", "items": {"type": "string"}},
+    "deliverables": {"type": "array", "items": {"type": "object", "required": ["aspect_ratio", "target_duration_seconds"], "properties": {"aspect_ratio": {"type": "string"}, "resolution": {"type": ["string", "null"]}, "frame_rate": {"type": ["number", "null"]}, "target_duration_seconds": {"type": "number", "exclusiveMinimum": 0}, "language": {"type": ["string", "null"]}}, "additionalProperties": false}},
+    "creative_preferences": {"type": "object", "properties": {"tone": {"type": "array", "items": {"type": "string"}}, "visual_direction": {"type": ["string", "null"]}, "sound_direction": {"type": ["string", "null"]}, "references": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": false},
+    "mandatory_facts": {"type": "array", "items": {"type": "string"}},
+    "prohibited_claims_or_elements": {"type": "array", "items": {"type": "string"}},
+    "constraints": {"type": "object", "required": ["budget_ceiling"], "properties": {"budget_ceiling": {"type": ["number", "null"], "minimum": 0}, "currency": {"type": ["string", "null"]}, "deadline": {"type": ["string", "null"], "format": "date"}, "available_assets": {"type": "array", "items": {"type": "string"}}, "rights_constraints": {"type": "array", "items": {"type": "string"}}, "technical_constraints": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": false},
+    "status": {"enum": ["draft", "needs-clarification", "ready-for-treatment", "approved", "archived"]}
+  },
+  "additionalProperties": false
+}

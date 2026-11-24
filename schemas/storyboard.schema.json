@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/video-editing/storyboard.schema.json",
+  "title": "Video Storyboard",
+  "type": "object",
+  "required": ["project_id", "version", "scenes"],
+  "properties": {
+    "project_id": {"type": "string"},
+    "version": {"type": "integer", "minimum": 1},
+    "canvas": {"type": "object", "properties": {"aspect_ratio": {"type": "string"}, "resolution": {"type": ["string", "null"]}, "frame_rate": {"type": ["number", "null"]}}, "additionalProperties": false},
+    "scenes": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["scene_id", "beat_id", "purpose", "shots"], "properties": {"scene_id": {"type": "string"}, "beat_id": {"type": "string"}, "purpose": {"type": "string"}, "transition_in": {"type": ["string", "null"]}, "transition_out": {"type": ["string", "null"]}, "shots": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["shot_id", "duration_seconds", "visual_description", "camera"], "properties": {"shot_id": {"type": "string"}, "duration_seconds": {"type": "number", "exclusiveMinimum": 0}, "visual_description": {"type": "string"}, "subject_action": {"type": "string"}, "camera": {"type": "object", "properties": {"shot_size": {"type": ["string", "null"]}, "angle": {"type": ["string", "null"]}, "movement": {"type": ["string", "null"]}, "lens_character": {"type": ["string", "null"]}}, "additionalProperties": false}, "lighting": {"type": ["string", "null"]}, "composition": {"type": ["string", "null"]}, "continuity_refs": {"type": "array", "items": {"type": "string"}}, "audio_cues": {"type": "array", "items": {"type": "string"}}, "generation_mode": {"enum": ["text-to-video", "image-to-video", "first-last-frame", "reference-guided", "real-footage", "still-motion", "3d-render", "screen-capture", "other"]}}, "additionalProperties": false}}, "notes": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": false}},
+    "approval_status": {"enum": ["draft", "review", "approved", "rejected"]}
+  },
+  "additionalProperties": false
+}
