@@ -1,0 +1,50 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials/
+.local/
+
+# Media and generated artifacts — store externally or use Git LFS deliberately
+media/
+raw-footage/
+source-audio/
+renders/
+exports/
+proxies/
+waveforms/
+thumbnails/
+cache/
+temp/
+tmp/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.aiff
+*.psd
+*.blend1
+*.blend2
+
+# Tool/runtime output
+node_modules/
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.log
+
+# Editor/OS state
+.vscode/
+.idea/
+*.swp
+*.swo

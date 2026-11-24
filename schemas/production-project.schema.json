@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/video-editing/production-project.schema.json",
+  "title": "Video Production Project",
+  "type": "object",
+  "required": ["project_id", "title", "objective", "deliverables", "status"],
+  "properties": {
+    "project_id": {"type": "string"},
+    "title": {"type": "string"},
+    "objective": {"type": "string"},
+    "audience": {"type": ["string", "null"]},
+    "platforms": {"type": "array", "items": {"type": "string"}},
+    "deliverables": {"type": "array", "items": {"type": "object", "required": ["aspect_ratio", "duration"], "properties": {"aspect_ratio": {"type": "string"}, "duration": {"type": "number"}, "resolution": {"type": ["string", "null"]}, "frame_rate": {"type": ["number", "null"]}}}},
+    "budget": {"type": ["number", "null"]},
+    "currency": {"type": ["string", "null"]},
+    "source_assets": {"type": "array", "items": {"type": "string"}},
+    "prompt_ids": {"type": "array", "items": {"type": "string"}},
+    "approval_gates": {"type": "array", "items": {"type": "string"}},
+    "status": {"enum": ["draft", "planning", "production", "editing", "qc", "delivered", "archived"]}
+  },
+  "additionalProperties": false
+}

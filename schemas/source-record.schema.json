@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/video-editing/source-record.schema.json",
+  "title": "Video Editing Source Record",
+  "type": "object",
+  "required": ["id", "name", "source_type", "canonical_location", "status", "import_decision"],
+  "properties": {
+    "id": {"type": "string"},
+    "name": {"type": "string"},
+    "source_type": {"enum": ["repository", "skill", "plugin", "connector", "tool", "provider", "model", "asset", "workflow", "reference"]},
+    "canonical_location": {"type": "string"},
+    "owner": {"type": ["string", "null"]},
+    "license": {"type": ["string", "null"]},
+    "version_or_commit": {"type": ["string", "null"]},
+    "retrieved_at": {"type": ["string", "null"], "format": "date"},
+    "capabilities": {"type": "array", "items": {"type": "string"}},
+    "status": {"enum": ["verified", "implemented", "available", "blocked", "experimental", "deprecated", "unknown"]},
+    "import_decision": {"enum": ["curated-copy", "reference-only", "vendored-dependency", "adapter", "reject", "pending"]},
+    "modifications": {"type": "array", "items": {"type": "string"}},
+    "dependencies": {"type": "array", "items": {"type": "string"}},
+    "limitations": {"type": "array", "items": {"type": "string"}},
+    "evidence": {"type": "array", "items": {"type": "string"}},
+    "last_verified": {"type": ["string", "null"], "format": "date"}
+  },
+  "additionalProperties": false
+}
