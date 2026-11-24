@@ -49,7 +49,7 @@
 - [x] Run EDIT and EDIT2 typecheck, unit/integration and browser E2E suites.
 - [x] Review repository for stale, duplicate or contradictory guidance.
 - [x] Prepare validation report, changelog and release status.
-- [ ] Create local release tag after final commit.
+- [x] Create local release tag after final commit.
 - [ ] Publish remote repository after owner confirms GitHub account and destination.
 
 ## Build order

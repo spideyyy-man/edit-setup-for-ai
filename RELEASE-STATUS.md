@@ -30,4 +30,4 @@
 The app repositories' own instructions assign application code changes to Claude and the application owner. The inspected EDIT2 path had no Git repository; EDIT had an existing untracked CLAUDE.md. To protect user work, this release includes exact adoption plans and handoff instructions instead of directly patching app code.
 
 ## Release integrity
-Run scripts/validate-repository.mjs before future commits. Preserve app repositories and their user changes. Local release tagging is separate from remote publication; push only after the owner confirms the target account and repository.
+Local Git release tag: v1.0.0 (created after the release commit). The working tree is clean. No remote is configured. Run scripts/validate-repository.mjs before future commits. Preserve app repositories and their user changes. Push only after the owner confirms the target account and repository.
