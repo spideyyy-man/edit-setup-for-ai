@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/video-editing/video-shot.schema.json",
+  "title": "Generated Video Shot",
+  "type": "object",
+  "required": ["project_id", "scene_id", "shot_id", "purpose", "generation_mode", "prompt", "continuity", "output", "status"],
+  "properties": {
+    "project_id": {"type": "string", "minLength": 1},
+    "scene_id": {"type": "string", "minLength": 1},
+    "shot_id": {"type": "string", "minLength": 1},
+    "purpose": {"type": "string"},
+    "target_usable_duration_seconds": {"type": ["number", "null"], "minimum": 0},
+    "generation_mode": {"enum": ["text-to-video", "image-to-video", "first-last-frame", "reference-guided", "extend", "video-to-video"]},
+    "provider": {"type": ["string", "null"]},
+    "model": {"type": ["string", "null"]},
+    "prompt": {"type": "string", "minLength": 1},
+    "negative_constraints": {"type": "array", "items": {"type": "string"}},
+    "reference_assets": {"type": "array", "items": {"type": "string"}},
+    "continuity": {
+      "type": "object",
+      "required": ["invariants"],
+      "properties": {
+        "invariants": {"type": "array", "items": {"type": "string"}},
+        "controlled_variations": {"type": "array", "items": {"type": "string"}},
+        "start_state": {"type": ["string", "null"]},
+        "end_state": {"type": ["string", "null"]},
+        "adjacent_shot_constraints": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "output": {
+      "type": "object",
+      "required": ["aspect_ratio"],
+      "properties": {
+        "aspect_ratio": {"type": "string"},
+        "resolution": {"type": ["string", "null"]},
+        "frame_rate": {"type": ["number", "null"]},
+        "duration_seconds": {"type": ["number", "null"]},
+        "audio_requested": {"type": "boolean"}
+      },
+      "additionalProperties": false
+    },
+    "generation_parameters": {"type": "object"},
+    "cost_estimate": {"type": ["number", "null"], "minimum": 0},
+    "currency": {"type": ["string", "null"]},
+    "fallback": {"type": ["string", "null"]},
+    "candidate_assets": {"type": "array", "items": {"type": "string"}},
+    "selected_asset": {"type": ["string", "null"]},
+    "review_notes": {"type": "array", "items": {"type": "string"}},
+    "status": {"enum": ["draft", "ready", "queued", "generated", "review", "accepted", "rejected", "blocked"]}
+  },
+  "additionalProperties": false
+}

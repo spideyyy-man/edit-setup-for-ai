@@ -32,11 +32,15 @@ This repository is the shared foundation for EDIT (normal editing agent) and EDI
 
 ## Start here
 1. [Video creation approaches](02-video-creation/VIDEO-CREATION-APPROACHES.md) — choose the right production method.
-2. [Claude video production method](08-agent-integration/CLAUDE-VIDEO-PRODUCTION-METHOD.md) — agent roles, stages, artifact contracts and approval gates.
-3. [Master pipeline](01-production-workflows/MASTER-PIPELINE.md) — end-to-end production.
-4. [Editing pipeline](04-editing-postproduction/EDITING-PIPELINE.md) — editing and post-production.
-5. [Sound design](05-audio-sound-design/SOUND-DESIGN.md) — audio craft and mix.
-6. [QC standards](09-quality-control/QC-STANDARDS.md) — delivery gates.
+2. [Prompt-to-video playbook](02-video-creation/PROMPT-TO-VIDEO-PLAYBOOK.md) — complete idea-to-generated-video workflow.
+3. [Generation strategy](02-video-creation/GENERATION-STRATEGY.md) — modes, economics and fallback ladder.
+4. [Continuity bible](02-video-creation/CONTINUITY-BIBLE.md) — maintain identity across shots.
+5. [Shot prompt template](06-ai-generation-prompts/VIDEO-SHOT-TEMPLATE.md) — structured shot-level prompt design.
+6. [Claude video production method](08-agent-integration/CLAUDE-VIDEO-PRODUCTION-METHOD.md) — agent roles, stages, artifact contracts and approval gates.
+7. [Master pipeline](01-production-workflows/MASTER-PIPELINE.md) — end-to-end production.
+8. [Editing pipeline](04-editing-postproduction/EDITING-PIPELINE.md) — editing and post-production.
+9. [Sound design](05-audio-sound-design/SOUND-DESIGN.md) — audio craft and mix.
+10. [QC standards](09-quality-control/QC-STANDARDS.md) — delivery gates.
 
 ## Non-negotiable rules
 1. Preserve source attribution, license, version and upstream URL for every imported asset.

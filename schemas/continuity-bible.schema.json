@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/video-editing/continuity-bible.schema.json",
+  "title": "Video Project Continuity Bible",
+  "type": "object",
+  "required": ["project_id", "version", "subjects", "products", "environment", "camera_grammar", "invariants"],
+  "properties": {
+    "project_id": {"type": "string"},
+    "version": {"type": "integer", "minimum": 1},
+    "subjects": {"type": "array", "items": {"type": "object", "required": ["id", "description"], "properties": {"id": {"type": "string"}, "description": {"type": "string"}, "reference_assets": {"type": "array", "items": {"type": "string"}}, "immutable_traits": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": false}},
+    "products": {"type": "array", "items": {"type": "object", "required": ["id", "description"], "properties": {"id": {"type": "string"}, "description": {"type": "string"}, "reference_assets": {"type": "array", "items": {"type": "string"}}, "identity_locks": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": false}},
+    "props_and_state": {"type": "array", "items": {"type": "string"}},
+    "environment": {"type": "object", "properties": {"location": {"type": ["string", "null"]}, "layout": {"type": ["string", "null"]}, "time_and_weather": {"type": ["string", "null"]}, "background_invariants": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": false},
+    "lighting_and_palette": {"type": "array", "items": {"type": "string"}},
+    "camera_grammar": {"type": "array", "items": {"type": "string"}},
+    "invariants": {"type": "array", "items": {"type": "string"}},
+    "controlled_variations": {"type": "array", "items": {"type": "string"}},
+    "timeline_notes": {"type": "array", "items": {"type": "string"}},
+    "prohibited_drift": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}
