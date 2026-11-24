@@ -32,15 +32,19 @@ This repository is the shared foundation for EDIT (normal editing agent) and EDI
 
 ## Start here
 1. [Video creation approaches](02-video-creation/VIDEO-CREATION-APPROACHES.md) — choose the right production method.
-2. [Prompt-to-video playbook](02-video-creation/PROMPT-TO-VIDEO-PLAYBOOK.md) — complete idea-to-generated-video workflow.
+2. [Prompt-to-video playbook](02-video-creation/PROMPT-TO-VIDEO-PLAYBOOK.md) — idea-to-generated-video workflow.
 3. [Generation strategy](02-video-creation/GENERATION-STRATEGY.md) — modes, economics and fallback ladder.
-4. [Continuity bible](02-video-creation/CONTINUITY-BIBLE.md) — maintain identity across shots.
-5. [Shot prompt template](06-ai-generation-prompts/VIDEO-SHOT-TEMPLATE.md) — structured shot-level prompt design.
-6. [Claude video production method](08-agent-integration/CLAUDE-VIDEO-PRODUCTION-METHOD.md) — agent roles, stages, artifact contracts and approval gates.
-7. [Master pipeline](01-production-workflows/MASTER-PIPELINE.md) — end-to-end production.
+4. [Animation pipeline](03-animation-motion/ANIMATION-PIPELINE.md) — code-driven animation from brief to delivery.
+5. [Runtime selector](03-animation-motion/RUNTIME-SELECTOR.md) — choose the right animation framework.
+6. [Motion design grammar](03-animation-motion/MOTION-DESIGN-GRAMMAR.md) — timing, easing, hierarchy and transitions.
+7. [Claude video production method](08-agent-integration/CLAUDE-VIDEO-PRODUCTION-METHOD.md) — agent roles, stages, artifact contracts and approval gates.
 8. [Editing pipeline](04-editing-postproduction/EDITING-PIPELINE.md) — editing and post-production.
 9. [Sound design](05-audio-sound-design/SOUND-DESIGN.md) — audio craft and mix.
 10. [QC standards](09-quality-control/QC-STANDARDS.md) — delivery gates.
+
+## Skills
+- [video-and-motion](skills/video-and-motion/SKILL.md) — end-to-end video production and routing.
+- [animation-motion](skills/animation-motion/SKILL.md) — code-driven 2D/3D animation and motion graphics.
 
 ## Non-negotiable rules
 1. Preserve source attribution, license, version and upstream URL for every imported asset.
@@ -53,7 +57,7 @@ This repository is the shared foundation for EDIT (normal editing agent) and EDI
 8. Prefer reusable workflows over one-off prompt dumps.
 
 ## Current status
-Foundation and first source synthesis completed. Source inventory, license audit and live capability verification remain in progress. Inventory entries are not endorsements or proof of current provider availability.
+Prompt-to-video knowledge contracts and code-animation architecture are documented. Runtime availability, provider access and production validation remain separate open tasks. Inventory entries are not proof of current entitlement or successful operation.
 
 ## First source projects
 - OpenMontage: `D:\spideyy\OpenMontage` — upstream project; AGPL-3.0 license. Use for architectural study; no wholesale code/skill import.

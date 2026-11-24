@@ -8,7 +8,7 @@ provenance: User's local skill, extended with independently authored prompt-to-v
 # Video and Motion Production Skill
 
 ## Trigger and route the request
-Use when the user asks to create, plan, animate, edit, finish, analyse or package a video. First identify whether the task is prompt-to-video, code-driven animation, footage editing or hybrid production.
+Use when the user asks to create, plan, animate, edit, finish, analyse or package a video. First classify the work.
 
 | Request | Procedure |
 |---|---|
@@ -16,11 +16,9 @@ Use when the user asks to create, plan, animate, edit, finish, analyse or packag
 | Shot prompt authoring | Video shot prompt template |
 | Multi-shot subject/product consistency | Continuity bible |
 | Provider/mode selection | Generation strategy and live capability verification |
-| Plan, script, storyboard | Storyboard and production contracts |
-| Title, lower-third, callout, chart or logo animation | Motion graphics |
-| Full video built in code | HyperFrames / Remotion production |
-| Trim, cut, join, resize, captions, batch edits | FFmpeg editing automation |
-| Music, sound effects, levels, final check | Sound and QC |
+| Code-driven animation, typography, diagrams or 3D | Load animation-motion skill |
+| Existing footage | Editing pipeline |
+| Sound and finishing | Sound design and QC |
 
 ## Operating rules
 - Orchestrate the workflow; do not claim Claude itself generated video or rendered media unless a connected tool actually did it.
@@ -31,32 +29,6 @@ Use when the user asks to create, plan, animate, edit, finish, analyse or packag
 - Ask one question at a time only when a missing decision blocks progress.
 - Do not begin expensive generation without an approved brief, storyboard, cost ceiling and fallback.
 - Distinguish plans, generated assets, rendered outputs and verified deliverables.
-
-## 1. Brief and asset check
-Record objective, audience, platform, length, aspect ratio and deadline. List footage, voiceover, images, logos, fonts and music. Probe media with ffprobe and flag frame-rate, resolution, missing-font and license mismatches.
-
-Platform starting points:
-- YouTube: 1920x1080, 16:9.
-- Shorts/Reels/TikTok: 1080x1920, 9:16; protect top/bottom UI safe zones.
-- Instagram feed: 1080x1350, 4:5.
-
-## 2. Storyboard
-Create one row per beat: time, narration/text, visual, motion and audio.
-- Hook: reveal payoff/problem immediately; motion begins early; use purposeful type and sound hit.
-- One idea per beat.
-- Change shot or visual state when the story needs it; don't obey arbitrary cut frequency.
-
-## 3. Motion graphics
-Every animation must direct attention, explain change or create emotion. Choose consistent easing and duration families. Animate the primary element first; stagger supporting elements intentionally. Verify readability and phone-size legibility.
-
-## 4. HyperFrames production
-Read the installed HyperFrames skill and follow its render contract. Build reusable scene components from the storyboard and drive timing from one timeline. Load assets/fonts locally. Inspect the rendered file, not only preview.
-
-## 5. FFmpeg editing
-Never overwrite source media. Write to a separate output path. Use validated inputs and explicit filters/codecs. For batch jobs, log every input/output/result and stop safely on failure.
-
-## 6. Sound and QC
-Keep dialogue clear above music; duck music under speech. Use SFX on meaningful cuts/actions, not every movement. Inspect the complete export at full and phone size. Check hook, scene changes, ending, typos, safe zones, black frames, sync, loudness, resolution, frame rate and duration.
 
 ## Prompt-to-video sequence
 1. Intake and source/rights audit.
@@ -73,12 +45,7 @@ Keep dialogue clear above music; duck music under speech. Use SFX on meaningful 
 12. Provenance and delivery package.
 
 ## Stop conditions
-Stop and report rather than fabricate capability when:
-- No generation provider is accessible.
-- Rights for a required asset are unknown.
-- The project exceeds its approved cost ceiling.
-- A critical identity/continuity issue cannot be repaired.
-- The output fails QC.
+Stop and report rather than fabricate capability when no provider is accessible, rights are unknown, the cost ceiling is exceeded, critical continuity cannot be repaired or output fails QC.
 
 ## Handoff
-Report export path, dimensions, frame rate, duration, loudness, QC findings, fixes, asset licenses, placeholders and editable project/source files. For planning tasks, provide the next durable artifact and identify its status. For production tasks, report what was actually created, what remains blocked and what was verified.
+Report export path, dimensions, frame rate, duration, loudness, QC findings, fixes, asset licences, placeholders and editable project/source files. For planning tasks, identify the next durable artifact and its status.

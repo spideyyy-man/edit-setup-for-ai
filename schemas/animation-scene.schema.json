@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/video-editing/animation-scene.schema.json",
+  "title": "Animation Scene",
+  "type": "object",
+  "required": ["scene_id", "purpose", "start_frame", "end_frame", "layers"],
+  "properties": {
+    "scene_id": {"type": "string"},
+    "purpose": {"type": "string"},
+    "start_frame": {"type": "integer", "minimum": 0},
+    "end_frame": {"type": "integer", "minimum": 1},
+    "background": {"type": ["string", "null"]},
+    "camera": {"type": ["object", "null"]},
+    "layers": {"type": "array", "items": {"type": "object", "required": ["element_id", "type", "z_index"], "properties": {"element_id": {"type": "string"}, "type": {"enum": ["text", "shape", "image", "video", "chart", "diagram", "3d-object", "camera", "effect", "group"]}, "z_index": {"type": "integer"}, "asset_ref": {"type": ["string", "null"]}, "content": {}, "transform": {"type": "object"}, "style": {"type": "object"}, "animation_tracks": {"type": "array", "items": {"type": "string"}}, "accessibility_label": {"type": ["string", "null"]}}, "additionalProperties": false}},
+    "audio_cues": {"type": "array", "items": {"type": "string"}},
+    "transition_in": {"type": ["string", "null"]},
+    "transition_out": {"type": ["string", "null"]},
+    "review_notes": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": false
+}

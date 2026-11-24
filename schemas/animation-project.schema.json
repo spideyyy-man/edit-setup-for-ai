@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/video-editing/animation-project.schema.json",
+  "title": "Code-Driven Animation Project",
+  "type": "object",
+  "required": ["project_id", "title", "runtime", "canvas", "timebase", "scenes", "status"],
+  "properties": {
+    "project_id": {"type": "string", "minLength": 1},
+    "title": {"type": "string"},
+    "visual_thesis": {"type": ["string", "null"]},
+    "runtime": {"enum": ["hyperframes-gsap", "remotion", "manimce", "threejs", "blender", "hybrid"]},
+    "canvas": {"type": "object", "required": ["width", "height"], "properties": {"width": {"type": "integer", "minimum": 1}, "height": {"type": "integer", "minimum": 1}, "aspect_ratio": {"type": "string"}, "colour_space": {"type": ["string", "null"]}}, "additionalProperties": false},
+    "timebase": {"type": "object", "required": ["fps", "unit"], "properties": {"fps": {"type": "number", "exclusiveMinimum": 0}, "unit": {"enum": ["frames"]}, "total_frames": {"type": ["integer", "null"], "minimum": 1}}, "additionalProperties": false},
+    "design_system": {"type": "object", "properties": {"palette": {"type": "array", "items": {"type": "string"}}, "typography": {"type": "array", "items": {"type": "string"}}, "spacing_rules": {"type": "array", "items": {"type": "string"}}, "motion_tokens": {"type": "array", "items": {"type": "string"}}}, "additionalProperties": false},
+    "scenes": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["scene_id", "start_frame", "end_frame", "purpose"], "properties": {"scene_id": {"type": "string"}, "start_frame": {"type": "integer", "minimum": 0}, "end_frame": {"type": "integer", "minimum": 1}, "purpose": {"type": "string"}, "workflow_ref": {"type": ["string", "null"]}, "elements": {"type": "array", "items": {"type": "string"}}, "transition_in": {"type": ["string", "null"]}, "transition_out": {"type": ["string", "null"]}}, "additionalProperties": false}},
+    "assets": {"type": "array", "items": {"type": "string"}},
+    "audio_tracks": {"type": "array", "items": {"type": "string"}},
+    "render_profile": {"type": "object"},
+    "status": {"enum": ["draft", "storyboard", "animatic", "implementation", "preview", "final-render", "qc", "delivered", "blocked"]}
+  },
+  "additionalProperties": false
+}
