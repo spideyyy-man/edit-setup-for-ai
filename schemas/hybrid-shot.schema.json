@@ -1,0 +1,23 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://example.invalid/video-editing/hybrid-shot.schema.json",
+  "title":"Hybrid Production Shot","type":"object",
+  "required":["project_id","scene_id","shot_id","purpose","primary_method","layers","duration_frames","acceptance_criteria","status"],
+  "properties":{
+    "project_id":{"type":"string","minLength":1},"scene_id":{"type":"string","minLength":1},
+    "shot_id":{"type":"string","minLength":1},"purpose":{"type":"string","minLength":1},
+    "primary_method":{"enum":["generated-video","live-action","still-image","procedural-2d","procedural-3d","screen-recording","archival-stock","mixed"]},
+    "layers":{"type":"array","items":{"type":"object","required":["layer_id","role","asset_type"],"properties":{
+      "layer_id":{"type":"string"},"role":{"type":"string"},"asset_type":{"type":"string"},
+      "asset_id":{"type":["string","null"]},"blend_or_composite_mode":{"type":["string","null"]},
+      "start_frame":{"type":"integer","minimum":0},"end_frame":{"type":["integer","null"],"minimum":0},
+      "notes":{"type":"string"}
+    },"additionalProperties":false}},
+    "duration_frames":{"type":"integer","minimum":1},"frame_rate":{"type":"number","exclusiveMinimum":0},
+    "continuity_constraints":{"type":"array","items":{"type":"string"}},
+    "fallback":{"type":["string","null"]},
+    "acceptance_criteria":{"type":"array","items":{"type":"string"},"minItems":1},
+    "approval_required":{"type":"boolean"},
+    "status":{"enum":["planned","blocked","assets-in-progress","ready-for-review","approved","rejected","assembled"]}
+  },"additionalProperties":false
+}

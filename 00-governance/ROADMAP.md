@@ -20,7 +20,11 @@
 - [x] Motion design grammar and framework playbooks for HyperFrames, Remotion, ManimCE, Three.js and Blender.
 - [x] Animation workflow playbooks: kinetic typography, data visualisation, product motion, scientific/math and 3D worlds.
 - [x] Animation scene, track and project schemas.
-- [ ] Expand full production-bible and asset-manifest contracts.
+- [x] Hybrid production playbook, medium selection, fallback strategy and approval gates.
+- [x] Asset lifecycle, provenance/rights metadata and media-asset schema.
+- [x] Hybrid shot and audio cue schemas.
+- [x] Scene mixing/compositing and audio integration workflows.
+- [ ] Expand full production-bible and sequence/timeline contracts.
 - [ ] Editing craft, timeline operations and post-production.
 - [ ] SFX, Foley, ambience, dialogue, music and mix standards.
 - [ ] Delivery profiles and platform-specific QC.
@@ -28,7 +32,7 @@
 ## Phase 2 — Agent-ready skills
 - [x] Define Claude's staged orchestration pattern, agent roles and approval gates.
 - [x] Define artifact contracts shared across production stages.
-- [x] Create trigger-based video-and-motion and animation-motion skills.
+- [x] Create trigger-based video-and-motion, animation-motion and hybrid-production skills.
 - [ ] Add dynamic capability selectors backed by verified runtime records.
 - [ ] Integrate shared standards into EDIT and EDIT2 without duplicating application code.
 
@@ -41,6 +45,7 @@
 ## Phase 4 — Reproducible production kits
 - [x] Create prompt-to-video project starter template.
 - [x] Create code-animation project starter template.
+- [x] Create hybrid-production project starter template.
 - [ ] Prompt packs for product films, explainers, documentaries, reels and ads.
 - [ ] Sound design libraries and mix templates.
 - [ ] Render templates and automated QC.

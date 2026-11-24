@@ -1,0 +1,17 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://example.invalid/video-editing/audio-cue.schema.json",
+  "title":"Audio Cue","type":"object",
+  "required":["cue_id","project_id","track_role","start_frame","status"],
+  "properties":{
+    "cue_id":{"type":"string"},"project_id":{"type":"string"},"asset_id":{"type":["string","null"]},
+    "track_role":{"enum":["dialogue","voiceover","production-sound","room-tone","ambience","foley","sfx","music","silence"]},
+    "start_frame":{"type":"integer","minimum":0},"end_frame":{"type":["integer","null"],"minimum":0},
+    "sync_event":{"type":["string","null"]},"gain_db":{"type":["number","null"]},
+    "pan":{"type":["number","null"],"minimum":-1,"maximum":1},
+    "fade_in_frames":{"type":"integer","minimum":0},"fade_out_frames":{"type":"integer","minimum":0},
+    "ducking_target":{"type":["string","null"]},
+    "rights_status":{"enum":["unknown","pending-review","approved","restricted","rejected"]},
+    "status":{"enum":["planned","placed","mixed","approved","rejected"]}
+  },"additionalProperties":false
+}

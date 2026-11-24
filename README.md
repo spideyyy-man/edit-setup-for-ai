@@ -37,14 +37,19 @@ This repository is the shared foundation for EDIT (normal editing agent) and EDI
 4. [Animation pipeline](03-animation-motion/ANIMATION-PIPELINE.md) — code-driven animation from brief to delivery.
 5. [Runtime selector](03-animation-motion/RUNTIME-SELECTOR.md) — choose the right animation framework.
 6. [Motion design grammar](03-animation-motion/MOTION-DESIGN-GRAMMAR.md) — timing, easing, hierarchy and transitions.
-7. [Claude video production method](08-agent-integration/CLAUDE-VIDEO-PRODUCTION-METHOD.md) — agent roles, stages, artifact contracts and approval gates.
-8. [Editing pipeline](04-editing-postproduction/EDITING-PIPELINE.md) — editing and post-production.
-9. [Sound design](05-audio-sound-design/SOUND-DESIGN.md) — audio craft and mix.
-10. [QC standards](09-quality-control/QC-STANDARDS.md) — delivery gates.
+7. [Hybrid production playbook](01-production-workflows/HYBRID-PRODUCTION-PLAYBOOK.md) — coordinate generated/live footage, motion, 3D, compositing and sound.
+8. [Media strategy](01-production-workflows/MEDIA-STRATEGY-AND-ASSET-ORCHESTRATION.md) — asset lifecycle, metadata, rights and lineage.
+9. [Scene mixing](01-production-workflows/SCENE-MIXING-AND-COMPOSITING.md) — compositing and integration standards.
+10. [Audio integration](05-audio-sound-design/AUDIO-INTEGRATION-WORKFLOW.md) — dialogue, ambience, Foley, SFX and music.
+11. [Claude video production method](08-agent-integration/CLAUDE-VIDEO-PRODUCTION-METHOD.md) — agent roles, stages, artifact contracts and approval gates.
+12. [Editing pipeline](04-editing-postproduction/EDITING-PIPELINE.md) — editing and post-production.
+13. [Sound design](05-audio-sound-design/SOUND-DESIGN.md) — audio craft and mix.
+14. [QC standards](09-quality-control/QC-STANDARDS.md) — delivery gates.
 
 ## Skills
 - [video-and-motion](skills/video-and-motion/SKILL.md) — end-to-end video production and routing.
 - [animation-motion](skills/animation-motion/SKILL.md) — code-driven 2D/3D animation and motion graphics.
+- [hybrid-production](skills/hybrid-production/SKILL.md) — multi-medium production orchestration.
 
 ## Non-negotiable rules
 1. Preserve source attribution, license, version and upstream URL for every imported asset.
@@ -57,7 +62,7 @@ This repository is the shared foundation for EDIT (normal editing agent) and EDI
 8. Prefer reusable workflows over one-off prompt dumps.
 
 ## Current status
-Prompt-to-video knowledge contracts and code-animation architecture are documented. Runtime availability, provider access and production validation remain separate open tasks. Inventory entries are not proof of current entitlement or successful operation.
+Prompt-to-video, code-animation and hybrid-production knowledge/contracts are documented. Runtime availability, provider access and production validation remain separate open tasks. Inventory entries are not proof of current entitlement or successful operation.
 
 ## First source projects
 - OpenMontage: `D:\spideyy\OpenMontage` — upstream project; AGPL-3.0 license. Use for architectural study; no wholesale code/skill import.

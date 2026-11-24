@@ -1,0 +1,34 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://example.invalid/video-editing/media-asset.schema.json",
+  "title":"Media Asset","type":"object",
+  "required":["asset_id","project_id","asset_type","origin","review_status"],
+  "properties":{
+    "asset_id":{"type":"string","minLength":1},"project_id":{"type":"string","minLength":1},
+    "scene_id":{"type":["string","null"]},"shot_id":{"type":["string","null"]},
+    "asset_type":{"enum":["generated-video","live-action","still-image","procedural-2d","procedural-3d","screen-recording","archival-stock","audio","graphic","intermediate"]},
+    "role":{"type":["string","null"]},"uri":{"type":["string","null"]},"version":{"type":"integer","minimum":1},
+    "origin":{"type":"object","required":["kind"],"properties":{
+      "kind":{"enum":["generated","captured","recorded","licensed","public-domain","authored","derived","unknown"]},
+      "creator":{"type":["string","null"]},"provider":{"type":["string","null"]},"model_or_tool":{"type":["string","null"]},
+      "source_url":{"type":["string","null"]},"created_at":{"type":["string","null"],"format":"date-time"}
+    },"additionalProperties":false},
+    "rights":{"type":"object","properties":{
+      "status":{"enum":["unknown","pending-review","approved","restricted","rejected"]},
+      "license":{"type":["string","null"]},"attribution":{"type":["string","null"]},
+      "commercial_use":{"type":["boolean","null"]},"territory":{"type":["string","null"]},"notes":{"type":"string"}
+    },"additionalProperties":false},
+    "technical":{"type":"object","properties":{
+      "container":{"type":["string","null"]},"codec":{"type":["string","null"]},
+      "duration_seconds":{"type":["number","null"],"minimum":0},"width":{"type":["integer","null"],"minimum":1},
+      "height":{"type":["integer","null"],"minimum":1},"frame_rate":{"type":["number","null"],"exclusiveMinimum":0},
+      "sample_rate_hz":{"type":["integer","null"],"minimum":1},"channels":{"type":["integer","null"],"minimum":1},
+      "colour_primaries":{"type":["string","null"]},"transfer_characteristic":{"type":["string","null"]},
+      "matrix_coefficients":{"type":["string","null"]},"alpha_mode":{"enum":["none","straight","premultiplied","unknown"]}
+    },"additionalProperties":false},
+    "derived_from":{"type":"array","items":{"type":"string"}},"supersedes":{"type":["string","null"]},
+    "checksum":{"type":["string","null"]},
+    "review_status":{"enum":["planned","requested","acquired","ingested","technical-review","creative-review","approved","rejected","superseded","archived"]},
+    "review_notes":{"type":"array","items":{"type":"string"}}
+  },"additionalProperties":false
+}
