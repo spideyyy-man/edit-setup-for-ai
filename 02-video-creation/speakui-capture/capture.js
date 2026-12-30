@@ -1,0 +1,9 @@
+﻿const {chromium}=require('D:/spideyy/Design and UI-UX/speak-ui/node_modules/playwright'),fs=require('fs');
+(async()=>{const d='D:/spideyy/video-editing/02-video-creation/speakui-capture';const b=await chromium.launch({headless:true,args:['--disable-dev-shm-usage']});const c=await b.newContext({viewport:{width:1920,height:1080},recordVideo:{dir:d,size:{width:1920,height:1080}},reducedMotion:'reduce'});const p=await c.newPage();p.setDefaultTimeout(10000);const log=[];const wait=t=>p.waitForTimeout(t);async function go(u){let r=await p.goto(u,{waitUntil:'domcontentloaded',timeout:60000});await wait(2200);log.push([u,r.status(),await p.locator('h1').allTextContents()]);}async function sc(y){await p.evaluate(y=>scrollTo({top:y,behavior:'smooth'}),y);await wait(1100)}async function click(re){let x=p.getByRole('button',{name:re});if(await x.count())await x.first().click().catch(()=>{});await wait(750)}
+await go('https://speakui.vercel.app/');await sc(780);await sc(1450);await sc(2280);await sc(0);
+await go('https://speakui.vercel.app/concept/dropdown-menu');await click(/Searchable Dropdown/);await click(/Workspace Actions/);await sc(780);await sc(1450);await sc(0);
+await go('https://speakui.vercel.app/concept/spring-physics');await click(/Underdamped Elastic Bounce/);await click(/Heavy Mass Sheet/);await sc(760);await sc(1500);await sc(0);
+await go('https://speakui.vercel.app/concept/backdrop-blur-glass');await click(/Sheer High-Blur Pane/);await sc(720);await sc(1450);await sc(0);
+await go('https://speakui.vercel.app/concept/visual-hierarchy');await click(/Flat Competing Weights/);await sc(700);await sc(1400);await sc(0);
+await go('https://speakui.vercel.app/');await wait(1800);await c.close();await b.close();let files=fs.readdirSync(d).filter(x=>x.endsWith('.webm'));fs.writeFileSync(d+'/report.json',JSON.stringify({log,files},null,2));console.log(JSON.stringify({log,files,d}));})().catch(e=>{console.error(e);process.exit(1)});
+

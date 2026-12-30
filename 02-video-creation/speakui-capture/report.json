@@ -1,0 +1,49 @@
+{
+  "log": [
+    [
+      "https://speakui.vercel.app/",
+      200,
+      [
+        "YOU SEE IT.NOW LEARN WHAT IT'S CALLED."
+      ]
+    ],
+    [
+      "https://speakui.vercel.app/concept/dropdown-menu",
+      200,
+      [
+        "Dropdown Menu"
+      ]
+    ],
+    [
+      "https://speakui.vercel.app/concept/spring-physics",
+      200,
+      [
+        "Spring Animations"
+      ]
+    ],
+    [
+      "https://speakui.vercel.app/concept/backdrop-blur-glass",
+      200,
+      [
+        "Backdrop Blur & Glassmorphism"
+      ]
+    ],
+    [
+      "https://speakui.vercel.app/concept/visual-hierarchy",
+      200,
+      [
+        "Visual Hierarchy"
+      ]
+    ],
+    [
+      "https://speakui.vercel.app/",
+      200,
+      [
+        "YOU SEE IT.NOW LEARN WHAT IT'S CALLED."
+      ]
+    ]
+  ],
+  "files": [
+    "page@40177728af4081ac30a7a5c9a66163e4.webm"
+  ]
+}
